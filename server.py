@@ -13,6 +13,7 @@ APP_DIR = Path(__file__).resolve().parent
 PUBLIC_FILES = {
     "/manifest.json": (APP_DIR / "manifest.json", "application/manifest+json; charset=utf-8"),
     "/sw.js": (APP_DIR / "sw.js", "text/javascript; charset=utf-8"),
+    "/docs/icon.svg": (APP_DIR / "docs" / "icon.svg", "image/svg+xml"),
 }
 DATA_DIR = APP_DIR / "data"
 QUESTIONS_FILE = DATA_DIR / "questions.json"
