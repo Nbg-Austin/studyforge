@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">StudyForge dashboard preview</title>
+  <desc id="desc">A dark blue study dashboard with a daily sprint, course cards and spaced review metrics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#153d5b"/></linearGradient>
+    <linearGradient id="hero" x1="0" x2="1"><stop stop-color="#1b5570"/><stop offset="1" stop-color="#0d1e35"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1200" height="680" fill="url(#bg)"/>
+  <rect x="24" y="24" width="185" height="632" rx="18" fill="#071221" stroke="#214360"/>
+  <text x="50" y="69" fill="#61e9ff" font-size="20" font-family="Arial" font-weight="700" letter-spacing="2">✦ STUDYFORGE</text>
+  <text x="50" y="98" fill="#7895a9" font-size="11" font-family="Arial" letter-spacing="1.5">LOCAL-FIRST EXAM OS</text>
+  <g fill="#a5bbcb" font-family="Arial" font-size="14"><text x="55" y="165">⌂  总览</text><text x="55" y="208">◈  开始答题</text><text x="55" y="251">△  错题复习</text><text x="55" y="294">◷  今日复习</text><text x="55" y="337">♜  小组排名</text></g>
+  <text x="50" y="600" fill="#68e0a6" font-size="11" font-family="Arial">FOCUS MODE</text>
+  <text x="50" y="622" fill="#638198" font-size="11" font-family="Arial">RECALL · REVIEW · REPEAT</text>
+  <rect x="230" y="24" width="946" height="632" rx="18" fill="#09192b" stroke="#214360"/>
+  <text x="265" y="62" fill="#61e9ff" font-size="11" font-family="Arial" letter-spacing="2">STUDYFORGE / EXAM CONTROL</text>
+  <text x="265" y="92" fill="#edf7ff" font-size="22" font-family="Arial" font-weight="700">期末冲刺学习平台</text>
+  <rect x="265" y="124" width="876" height="132" rx="18" fill="url(#hero)" stroke="#275777" filter="url(#shadow)"/>
+  <text x="290" y="168" fill="#edf7ff" font-size="25" font-family="Arial" font-weight="700">少花时间，先把最容易丢分的拿回来</text>
+  <text x="290" y="197" fill="#a6bdcd" font-size="13" font-family="Arial">主动回忆 · 间隔复习 · 小组挑战 · 数据留在本机</text>
+  <rect x="920" y="174" width="175" height="43" rx="10" fill="#2b78a5" stroke="#80e2ff"/>
+  <text x="951" y="201" fill="#fff" font-size="14" font-family="Arial" font-weight="700">开始 15 分钟冲刺</text>
+  <g font-family="Arial"><rect x="265" y="277" width="280" height="90" rx="14" fill="#0a1b2e" stroke="#214360"/><rect x="563" y="277" width="280" height="90" rx="14" fill="#0a1b2e" stroke="#214360"/><rect x="861" y="277" width="280" height="90" rx="14" fill="#0a1b2e" stroke="#214360"/><text x="286" y="305" fill="#86a0b5" font-size="12">连续学习</text><text x="286" y="341" fill="#61e9ff" font-size="28" font-weight="700">7 天</text><text x="584" y="305" fill="#86a0b5" font-size="12">待复习</text><text x="584" y="341" fill="#61e9ff" font-size="28" font-weight="700">12 题</text><text x="882" y="305" fill="#86a0b5" font-size="12">个人 XP</text><text x="882" y="341" fill="#61e9ff" font-size="28" font-weight="700">860</text></g>
+  <text x="265" y="405" fill="#edf7ff" font-size="16" font-family="Arial" font-weight="700">我的课程地图</text>
+  <g font-family="Arial"><rect x="265" y="427" width="280" height="132" rx="14" fill="#0f253d" stroke="#214360"/><rect x="563" y="427" width="280" height="132" rx="14" fill="#0f253d" stroke="#214360"/><rect x="861" y="427" width="280" height="132" rx="14" fill="#0f253d" stroke="#214360"/><text x="286" y="460" fill="#edf7ff" font-size="16" font-weight="700">高等数学</text><text x="286" y="484" fill="#86a0b5" font-size="11">100 道题 · 覆盖到不定积分</text><rect x="286" y="513" width="230" height="7" rx="3" fill="#142b43"/><rect x="286" y="513" width="110" height="7" rx="3" fill="#61e9ff"/><text x="286" y="546" fill="#61e9ff" font-size="11">48% 掌握度</text><text x="584" y="460" fill="#edf7ff" font-size="16" font-weight="700">普通化学</text><text x="584" y="484" fill="#86a0b5" font-size="11">热力学 · 平衡 · 电化学</text><rect x="584" y="513" width="230" height="7" rx="3" fill="#142b43"/><rect x="584" y="513" width="150" height="7" rx="3" fill="#a992ff"/><text x="584" y="546" fill="#a992ff" font-size="11">65% 掌握度</text><text x="882" y="460" fill="#edf7ff" font-size="16" font-weight="700">人体解剖生理学</text><text x="882" y="484" fill="#86a0b5" font-size="11">结构 · 系统 · 传导通路</text><rect x="882" y="513" width="230" height="7" rx="3" fill="#142b43"/><rect x="882" y="513" width="80" height="7" rx="3" fill="#68e0a6"/><text x="882" y="546" fill="#68e0a6" font-size="11">35% 掌握度</text></g>
+  <text x="265" y="614" fill="#5d788b" font-size="11" font-family="Arial">StudyForge · local-first by Austin · MIT License</text>
+</svg>

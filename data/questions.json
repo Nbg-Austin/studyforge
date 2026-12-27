@@ -1,0 +1,1806 @@
+[
+  {
+    "id": "math-001",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin x/x 的极限是多少？",
+    "options": [
+      "0",
+      "2",
+      "不存在",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "把 sin x/x 写成 1·sin x/(1x)，结果为 1。",
+    "level": 1
+  },
+  {
+    "id": "math-002",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(2x)/x 的极限是多少？",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "不存在"
+    ],
+    "answer": 0,
+    "explanation": "把 sin(2x)/x 写成 2·sin(2x)/(2x)，结果为 2。",
+    "level": 1
+  },
+  {
+    "id": "math-003",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(3x)/x 的极限是多少？",
+    "options": [
+      "不存在",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "把 sin(3x)/x 写成 3·sin(3x)/(3x)，结果为 3。",
+    "level": 1
+  },
+  {
+    "id": "math-004",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(4x)/x 的极限是多少？",
+    "options": [
+      "5",
+      "不存在",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "把 sin(4x)/x 写成 4·sin(4x)/(4x)，结果为 4。",
+    "level": 1
+  },
+  {
+    "id": "math-005",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(5x)/x 的极限是多少？",
+    "options": [
+      "4",
+      "6",
+      "不存在",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "把 sin(5x)/x 写成 5·sin(5x)/(5x)，结果为 5。",
+    "level": 1
+  },
+  {
+    "id": "math-006",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(6x)/x 的极限是多少？",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "不存在"
+    ],
+    "answer": 0,
+    "explanation": "把 sin(6x)/x 写成 6·sin(6x)/(6x)，结果为 6。",
+    "level": 1
+  },
+  {
+    "id": "math-007",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(7x)/x 的极限是多少？",
+    "options": [
+      "不存在",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "把 sin(7x)/x 写成 7·sin(7x)/(7x)，结果为 7。",
+    "level": 1
+  },
+  {
+    "id": "math-008",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(8x)/x 的极限是多少？",
+    "options": [
+      "9",
+      "不存在",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "把 sin(8x)/x 写成 8·sin(8x)/(8x)，结果为 8。",
+    "level": 1
+  },
+  {
+    "id": "math-009",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(9x)/x 的极限是多少？",
+    "options": [
+      "8",
+      "10",
+      "不存在",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "把 sin(9x)/x 写成 9·sin(9x)/(9x)，结果为 9。",
+    "level": 1
+  },
+  {
+    "id": "math-010",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，sin(10x)/x 的极限是多少？",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "不存在"
+    ],
+    "answer": 0,
+    "explanation": "把 sin(10x)/x 写成 10·sin(10x)/(10x)，结果为 10。",
+    "level": 1
+  },
+  {
+    "id": "math-011",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(1-cos(2x))/x² 的极限是多少？",
+    "options": [
+      "0",
+      "4/2",
+      "2/2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "利用 1-cos u 约等于 u²/2，结果为 4/2。",
+    "level": 1
+  },
+  {
+    "id": "math-012",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(1-cos(3x))/x² 的极限是多少？",
+    "options": [
+      "9",
+      "0",
+      "9/2",
+      "3/2"
+    ],
+    "answer": 2,
+    "explanation": "利用 1-cos u 约等于 u²/2，结果为 9/2。",
+    "level": 1
+  },
+  {
+    "id": "math-013",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(1-cos(4x))/x² 的极限是多少？",
+    "options": [
+      "4/2",
+      "16",
+      "0",
+      "16/2"
+    ],
+    "answer": 3,
+    "explanation": "利用 1-cos u 约等于 u²/2，结果为 16/2。",
+    "level": 1
+  },
+  {
+    "id": "math-014",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(1-cos(5x))/x² 的极限是多少？",
+    "options": [
+      "25/2",
+      "5/2",
+      "25",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "利用 1-cos u 约等于 u²/2，结果为 25/2。",
+    "level": 1
+  },
+  {
+    "id": "math-015",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(1-cos(6x))/x² 的极限是多少？",
+    "options": [
+      "0",
+      "36/2",
+      "6/2",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "利用 1-cos u 约等于 u²/2，结果为 36/2。",
+    "level": 1
+  },
+  {
+    "id": "math-016",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(e^x-1)/x 的极限是多少？",
+    "options": [
+      "-1",
+      "不存在",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "令 u=1x，使用基本指数极限，结果为 1。",
+    "level": 1
+  },
+  {
+    "id": "math-017",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(e^(2x)-1)/x 的极限是多少？",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "令 u=2x，使用基本指数极限，结果为 2。",
+    "level": 1
+  },
+  {
+    "id": "math-018",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(e^(3x)-1)/x 的极限是多少？",
+    "options": [
+      "3",
+      "9",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "令 u=3x，使用基本指数极限，结果为 3。",
+    "level": 1
+  },
+  {
+    "id": "math-019",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(e^(4x)-1)/x 的极限是多少？",
+    "options": [
+      "0",
+      "4",
+      "16",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "令 u=4x，使用基本指数极限，结果为 4。",
+    "level": 1
+  },
+  {
+    "id": "math-020",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(e^(5x)-1)/x 的极限是多少？",
+    "options": [
+      "1",
+      "0",
+      "5",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "令 u=5x，使用基本指数极限，结果为 5。",
+    "level": 1
+  },
+  {
+    "id": "math-021",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 1 时，(x²-1)/(x-1) 的极限是多少？",
+    "options": [
+      "0",
+      "1",
+      "不存在",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "约去 x-1 后为 x+1。",
+    "level": 1
+  },
+  {
+    "id": "math-022",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 2 时，(x³-8)/(x-2) 的极限是多少？",
+    "options": [
+      "12",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "因式分解后得到 x²+2x+4。",
+    "level": 1
+  },
+  {
+    "id": "math-023",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于正无穷时，(2x+1)/(x-3) 的极限是多少？",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "同次有理式取最高次项系数之比。",
+    "level": 1
+  },
+  {
+    "id": "math-024",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于正无穷时，(5x²-1)/(2x²+3x) 的极限是多少？",
+    "options": [
+      "5",
+      "0",
+      "5/2",
+      "2/5"
+    ],
+    "answer": 2,
+    "explanation": "同次有理式取最高次项系数之比。",
+    "level": 1
+  },
+  {
+    "id": "math-025",
+    "subject": "高等数学",
+    "topic": "极限",
+    "question": "当 x 趋近于 0 时，(√(1+x)-1)/x 的极限是多少？",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation": "分子有理化后代入即可。",
+    "level": 1
+  },
+  {
+    "id": "math-026",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 f(x)=x^2 在 x=2 处的导数是多少？",
+    "options": [
+      "4",
+      "0",
+      "1",
+      "-1"
+    ],
+    "answer": 0,
+    "explanation": "f′(x)=2x^1，代入 x=2 得 4。",
+    "level": 1
+  },
+  {
+    "id": "math-027",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 f(x)=x^3 在 x=2 处的导数是多少？",
+    "options": [
+      "0",
+      "12",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "f′(x)=3x^2，代入 x=2 得 12。",
+    "level": 1
+  },
+  {
+    "id": "math-028",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 f(x)=x^4 在 x=1 处的导数是多少？",
+    "options": [
+      "0",
+      "-1",
+      "4",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "f′(x)=4x^3，代入 x=1 得 4。",
+    "level": 1
+  },
+  {
+    "id": "math-029",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 f(x)=x^5 在 x=-1 处的导数是多少？",
+    "options": [
+      "-5",
+      "-1",
+      "0",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "f′(x)=5x^4，代入 x=-1 得 5。",
+    "level": 1
+  },
+  {
+    "id": "math-030",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 f(x)=x^6 在 x=2 处的导数是多少？",
+    "options": [
+      "192",
+      "12",
+      "64",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "f′(x)=6x^5，代入 x=2 得 192。",
+    "level": 1
+  },
+  {
+    "id": "math-031",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin x 在 x=0 处的导数是多少？",
+    "options": [
+      "不存在",
+      "1",
+      "0",
+      "-1"
+    ],
+    "answer": 1,
+    "explanation": "y′=1cos x，代入 0 得 1。",
+    "level": 1
+  },
+  {
+    "id": "math-032",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin(2x) 在 x=0 处的导数是多少？",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "y′=2cos(2x)，代入 0 得 2。",
+    "level": 1
+  },
+  {
+    "id": "math-033",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin(3x) 在 x=0 处的导数是多少？",
+    "options": [
+      "0",
+      "1",
+      "9",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "y′=3cos(3x)，代入 0 得 3。",
+    "level": 1
+  },
+  {
+    "id": "math-034",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin(4x) 在 x=0 处的导数是多少？",
+    "options": [
+      "4",
+      "0",
+      "1",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "y′=4cos(4x)，代入 0 得 4。",
+    "level": 1
+  },
+  {
+    "id": "math-035",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin(5x) 在 x=0 处的导数是多少？",
+    "options": [
+      "25",
+      "5",
+      "0",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "y′=5cos(5x)，代入 0 得 5。",
+    "level": 1
+  },
+  {
+    "id": "math-036",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^x 在 x=0 处的导数是多少？",
+    "options": [
+      "0",
+      "-1",
+      "1",
+      "e^1"
+    ],
+    "answer": 2,
+    "explanation": "y′=1e^x，代入 0 得 1。",
+    "level": 1
+  },
+  {
+    "id": "math-037",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^(2x) 在 x=0 处的导数是多少？",
+    "options": [
+      "1",
+      "e^2",
+      "0",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "y′=2e^(2x)，代入 0 得 2。",
+    "level": 1
+  },
+  {
+    "id": "math-038",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^(3x) 在 x=0 处的导数是多少？",
+    "options": [
+      "3",
+      "1",
+      "e^3",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "y′=3e^(3x)，代入 0 得 3。",
+    "level": 1
+  },
+  {
+    "id": "math-039",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^(4x) 在 x=0 处的导数是多少？",
+    "options": [
+      "0",
+      "4",
+      "1",
+      "e^4"
+    ],
+    "answer": 1,
+    "explanation": "y′=4e^(4x)，代入 0 得 4。",
+    "level": 1
+  },
+  {
+    "id": "math-040",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^(5x) 在 x=0 处的导数是多少？",
+    "options": [
+      "e^5",
+      "0",
+      "5",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "y′=5e^(5x)，代入 0 得 5。",
+    "level": 1
+  },
+  {
+    "id": "math-041",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=x²sin x 在 x=π 处的导数是多少？",
+    "options": [
+      "0",
+      "π²",
+      "2π",
+      "-π²"
+    ],
+    "answer": 3,
+    "explanation": "用乘积法则求导。",
+    "level": 1
+  },
+  {
+    "id": "math-042",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "由 x²+y²=25 确定的曲线，在点 (3,4) 处 dy/dx 是多少？",
+    "options": [
+      "-3/4",
+      "-4/3",
+      "3/4",
+      "4/3"
+    ],
+    "answer": 0,
+    "explanation": "隐函数求导得 y′=-x/y。",
+    "level": 2
+  },
+  {
+    "id": "math-043",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=x^x 在 x=1 处的导数是多少？",
+    "options": [
+      "不存在",
+      "1",
+      "0",
+      "e"
+    ],
+    "answer": 1,
+    "explanation": "对 y=x^x 取对数后求导。",
+    "level": 2
+  },
+  {
+    "id": "math-044",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "曲线 y=x² 在点 (1,1) 处的切线方程是？",
+    "options": [
+      "y=2x+1",
+      "y=x-1",
+      "y=2x-1",
+      "y=x+1"
+    ],
+    "answer": 2,
+    "explanation": "切线斜率为 y′(1)=2。",
+    "level": 1
+  },
+  {
+    "id": "math-045",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=√x 在 x=4 处的导数是多少？",
+    "options": [
+      "1/2",
+      "2",
+      "4",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": "y′=1/(2√x)。",
+    "level": 1
+  },
+  {
+    "id": "math-046",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=ln(sin x) 在 x=π/4 处的导数是多少？",
+    "options": [
+      "1",
+      "-1",
+      "0",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "y′=cot x，cot(π/4)=1。",
+    "level": 1
+  },
+  {
+    "id": "math-047",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=sin(x²) 在 x=1 处的导数是多少？",
+    "options": [
+      "cos 1",
+      "2cos 1",
+      "sin 1",
+      "2sin 1"
+    ],
+    "answer": 1,
+    "explanation": "链式法则得 y′=2x cos(x²)。",
+    "level": 2
+  },
+  {
+    "id": "math-048",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=e^(-x²) 在 x=0 处的导数是多少？",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "-2"
+    ],
+    "answer": 2,
+    "explanation": "y′=-2xe^(-x²)，代入 0 得 0。",
+    "level": 1
+  },
+  {
+    "id": "math-049",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=(x+1)/(x-1) 在 x=2 处的导数是多少？",
+    "options": [
+      "-1",
+      "1",
+      "2",
+      "-2"
+    ],
+    "answer": 3,
+    "explanation": "商法则得 y′=-2/(x-1)²。",
+    "level": 1
+  },
+  {
+    "id": "math-050",
+    "subject": "高等数学",
+    "topic": "导数",
+    "question": "函数 y=arctan x 在 x=0 处的导数是多少？",
+    "options": [
+      "1",
+      "0",
+      "1/2",
+      "π/2"
+    ],
+    "answer": 0,
+    "explanation": "y′=1/(1+x²)。",
+    "level": 1
+  },
+  {
+    "id": "math-051",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x²-2x+1 的极小值点横坐标是？",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "f′(x)=2x-2=0，所以横坐标为 1。",
+    "level": 1
+  },
+  {
+    "id": "math-052",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x²-4x+4 的极小值点横坐标是？",
+    "options": [
+      "3",
+      "-2",
+      "2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "f′(x)=2x-4=0，所以横坐标为 2。",
+    "level": 1
+  },
+  {
+    "id": "math-053",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x²-6x+9 的极小值点横坐标是？",
+    "options": [
+      "0",
+      "4",
+      "-3",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "f′(x)=2x-6=0，所以横坐标为 3。",
+    "level": 1
+  },
+  {
+    "id": "math-054",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x²-8x+16 的极小值点横坐标是？",
+    "options": [
+      "4",
+      "0",
+      "5",
+      "-4"
+    ],
+    "answer": 0,
+    "explanation": "f′(x)=2x-8=0，所以横坐标为 4。",
+    "level": 1
+  },
+  {
+    "id": "math-055",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x²-10x+25 的极小值点横坐标是？",
+    "options": [
+      "-5",
+      "5",
+      "0",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "f′(x)=2x-10=0，所以横坐标为 5。",
+    "level": 1
+  },
+  {
+    "id": "math-056",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x^2 在 (0,+∞) 上的单调性是？",
+    "options": [
+      "先增后减",
+      "常数",
+      "单调递增",
+      "单调递减"
+    ],
+    "answer": 2,
+    "explanation": "f′(x)=2x^1>0。",
+    "level": 1
+  },
+  {
+    "id": "math-057",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x^3 在 (0,+∞) 上的单调性是？",
+    "options": [
+      "单调递减",
+      "先增后减",
+      "常数",
+      "单调递增"
+    ],
+    "answer": 3,
+    "explanation": "f′(x)=3x^2>0。",
+    "level": 1
+  },
+  {
+    "id": "math-058",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x^4 在 (0,+∞) 上的单调性是？",
+    "options": [
+      "单调递增",
+      "单调递减",
+      "先增后减",
+      "常数"
+    ],
+    "answer": 0,
+    "explanation": "f′(x)=4x^3>0。",
+    "level": 1
+  },
+  {
+    "id": "math-059",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x^5 在 (0,+∞) 上的单调性是？",
+    "options": [
+      "常数",
+      "单调递增",
+      "单调递减",
+      "先增后减"
+    ],
+    "answer": 1,
+    "explanation": "f′(x)=5x^4>0。",
+    "level": 1
+  },
+  {
+    "id": "math-060",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x^6 在 (0,+∞) 上的单调性是？",
+    "options": [
+      "先增后减",
+      "常数",
+      "单调递增",
+      "单调递减"
+    ],
+    "answer": 2,
+    "explanation": "f′(x)=6x^5>0。",
+    "level": 1
+  },
+  {
+    "id": "math-061",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=-x^2 在 x>0 上的单调性是？",
+    "options": [
+      "单调递增",
+      "先增后减",
+      "常数",
+      "单调递减"
+    ],
+    "answer": 3,
+    "explanation": "f′(x)=-2x^1<0。",
+    "level": 1
+  },
+  {
+    "id": "math-062",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=-x^3 在 x>0 上的单调性是？",
+    "options": [
+      "单调递减",
+      "单调递增",
+      "先增后减",
+      "常数"
+    ],
+    "answer": 0,
+    "explanation": "f′(x)=-3x^2<0。",
+    "level": 1
+  },
+  {
+    "id": "math-063",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=-x^4 在 x>0 上的单调性是？",
+    "options": [
+      "常数",
+      "单调递减",
+      "单调递增",
+      "先增后减"
+    ],
+    "answer": 1,
+    "explanation": "f′(x)=-4x^3<0。",
+    "level": 1
+  },
+  {
+    "id": "math-064",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=-x^5 在 x>0 上的单调性是？",
+    "options": [
+      "先增后减",
+      "常数",
+      "单调递减",
+      "单调递增"
+    ],
+    "answer": 2,
+    "explanation": "f′(x)=-5x^4<0。",
+    "level": 1
+  },
+  {
+    "id": "math-065",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=-x^6 在 x>0 上的单调性是？",
+    "options": [
+      "单调递增",
+      "先增后减",
+      "常数",
+      "单调递减"
+    ],
+    "answer": 3,
+    "explanation": "f′(x)=-6x^5<0。",
+    "level": 1
+  },
+  {
+    "id": "math-066",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "一个长方形周长为 20，面积最大时的面积是多少？",
+    "options": [
+      "25",
+      "20",
+      "24",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "周长固定时正方形面积最大，边长为 5。",
+    "level": 2
+  },
+  {
+    "id": "math-067",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "圆的半径以每秒 2 cm 的速度增加。当半径为 3 cm 时，面积增加速度是多少？",
+    "options": [
+      "18π",
+      "12π",
+      "6π",
+      "9π"
+    ],
+    "answer": 1,
+    "explanation": "A=πr²，dA/dt=2πr·dr/dt。",
+    "level": 2
+  },
+  {
+    "id": "math-068",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=x³ 的拐点横坐标是？",
+    "options": [
+      "1",
+      "不存在",
+      "0",
+      "-1"
+    ],
+    "answer": 2,
+    "explanation": "f′′(x)=6x 在 x=0 处变号。",
+    "level": 1
+  },
+  {
+    "id": "math-069",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "函数 f(x)=(2x+1)/(x+3) 的水平渐近线是？",
+    "options": [
+      "y=0",
+      "y=1",
+      "x=-3",
+      "y=2"
+    ],
+    "answer": 3,
+    "explanation": "同次有理式的水平渐近线为 y=2。",
+    "level": 1
+  },
+  {
+    "id": "math-070",
+    "subject": "高等数学",
+    "topic": "导数应用",
+    "question": "lim(x→正无穷) ln x/x 的结果是？",
+    "options": [
+      "0",
+      "1",
+      "∞",
+      "不存在"
+    ],
+    "answer": 0,
+    "explanation": "用洛必达法则后得到 lim 1/x=0。",
+    "level": 2
+  },
+  {
+    "id": "math-071",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫1 dx 等于？",
+    "options": [
+      "0",
+      "x+C",
+      "x²+C",
+      "0x^-1+C"
+    ],
+    "answer": 1,
+    "explanation": "常数 1 的原函数为 x+C。",
+    "level": 1
+  },
+  {
+    "id": "math-072",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x dx 等于？",
+    "options": [
+      "x²+C",
+      "1x^0+C",
+      "x²/2+C",
+      "x+C"
+    ],
+    "answer": 2,
+    "explanation": "幂函数积分公式。",
+    "level": 1
+  },
+  {
+    "id": "math-073",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^2 dx 等于？",
+    "options": [
+      "x+C",
+      "x²+C",
+      "2x^1+C",
+      "x^3/3+C"
+    ],
+    "answer": 3,
+    "explanation": "使用幂函数积分公式，结果为 x^3/3+C。",
+    "level": 1
+  },
+  {
+    "id": "math-074",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^3 dx 等于？",
+    "options": [
+      "x^4/4+C",
+      "x+C",
+      "x²+C",
+      "3x^2+C"
+    ],
+    "answer": 0,
+    "explanation": "使用幂函数积分公式，结果为 x^4/4+C。",
+    "level": 1
+  },
+  {
+    "id": "math-075",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^4 dx 等于？",
+    "options": [
+      "4x^3+C",
+      "x^5/5+C",
+      "x+C",
+      "x²+C"
+    ],
+    "answer": 1,
+    "explanation": "使用幂函数积分公式，结果为 x^5/5+C。",
+    "level": 1
+  },
+  {
+    "id": "math-076",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^5 dx 等于？",
+    "options": [
+      "x²+C",
+      "5x^4+C",
+      "x^6/6+C",
+      "x+C"
+    ],
+    "answer": 2,
+    "explanation": "使用幂函数积分公式，结果为 x^6/6+C。",
+    "level": 1
+  },
+  {
+    "id": "math-077",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^6 dx 等于？",
+    "options": [
+      "x+C",
+      "x²+C",
+      "6x^5+C",
+      "x^7/7+C"
+    ],
+    "answer": 3,
+    "explanation": "使用幂函数积分公式，结果为 x^7/7+C。",
+    "level": 1
+  },
+  {
+    "id": "math-078",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^7 dx 等于？",
+    "options": [
+      "x^8/8+C",
+      "x+C",
+      "x²+C",
+      "7x^6+C"
+    ],
+    "answer": 0,
+    "explanation": "使用幂函数积分公式，结果为 x^8/8+C。",
+    "level": 1
+  },
+  {
+    "id": "math-079",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^8 dx 等于？",
+    "options": [
+      "8x^7+C",
+      "x^9/9+C",
+      "x+C",
+      "x²+C"
+    ],
+    "answer": 1,
+    "explanation": "使用幂函数积分公式，结果为 x^9/9+C。",
+    "level": 1
+  },
+  {
+    "id": "math-080",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x^9 dx 等于？",
+    "options": [
+      "x²+C",
+      "9x^8+C",
+      "x^10/10+C",
+      "x+C"
+    ],
+    "answer": 2,
+    "explanation": "使用幂函数积分公式，结果为 x^10/10+C。",
+    "level": 1
+  },
+  {
+    "id": "math-081",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫cos x dx 等于？",
+    "options": [
+      "sin x+C",
+      "-cos x+C",
+      "cos(1x)+C",
+      "sin(1x)/1+C"
+    ],
+    "answer": 3,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 sin x/1+C。",
+    "level": 1
+  },
+  {
+    "id": "math-082",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫cos(2x) dx 等于？",
+    "options": [
+      "sin(2x)/2+C",
+      "sin x+C",
+      "-cos x+C",
+      "cos(2x)+C"
+    ],
+    "answer": 0,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 sin(2x)/2+C。",
+    "level": 1
+  },
+  {
+    "id": "math-083",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫cos(3x) dx 等于？",
+    "options": [
+      "cos(3x)+C",
+      "sin(3x)/3+C",
+      "sin x+C",
+      "-cos x+C"
+    ],
+    "answer": 1,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 sin(3x)/3+C。",
+    "level": 1
+  },
+  {
+    "id": "math-084",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫cos(4x) dx 等于？",
+    "options": [
+      "-cos x+C",
+      "cos(4x)+C",
+      "sin(4x)/4+C",
+      "sin x+C"
+    ],
+    "answer": 2,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 sin(4x)/4+C。",
+    "level": 1
+  },
+  {
+    "id": "math-085",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫sin x dx 等于？",
+    "options": [
+      "sin x+C",
+      "-cos x+C",
+      "sin(1x)+C",
+      "-cos(1x)/1+C"
+    ],
+    "answer": 3,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 -cos x/1+C。",
+    "level": 1
+  },
+  {
+    "id": "math-086",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫sin(2x) dx 等于？",
+    "options": [
+      "-cos(2x)/2+C",
+      "sin x+C",
+      "-cos x+C",
+      "sin(2x)+C"
+    ],
+    "answer": 0,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 -cos(2x)/2+C。",
+    "level": 1
+  },
+  {
+    "id": "math-087",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫sin(3x) dx 等于？",
+    "options": [
+      "sin(3x)+C",
+      "-cos(3x)/3+C",
+      "sin x+C",
+      "-cos x+C"
+    ],
+    "answer": 1,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 -cos(3x)/3+C。",
+    "level": 1
+  },
+  {
+    "id": "math-088",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫sin(4x) dx 等于？",
+    "options": [
+      "-cos x+C",
+      "sin(4x)+C",
+      "-cos(4x)/4+C",
+      "sin x+C"
+    ],
+    "answer": 2,
+    "explanation": "对复合三角函数使用链式法则逆运算，结果为 -cos(4x)/4+C。",
+    "level": 1
+  },
+  {
+    "id": "math-089",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫e^x dx 等于？",
+    "options": [
+      "e^(1x)+C",
+      "1e^(1x)+C",
+      "ln|x|+C",
+      "e^(1x)/1+C"
+    ],
+    "answer": 3,
+    "explanation": "链式法则逆运算。",
+    "level": 1
+  },
+  {
+    "id": "math-090",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫e^(2x) dx 等于？",
+    "options": [
+      "e^(2x)/2+C",
+      "e^(2x)+C",
+      "2e^(2x)+C",
+      "ln|x|+C"
+    ],
+    "answer": 0,
+    "explanation": "链式法则逆运算。",
+    "level": 1
+  },
+  {
+    "id": "math-091",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫e^(3x) dx 等于？",
+    "options": [
+      "ln|x|+C",
+      "e^(3x)/3+C",
+      "e^(3x)+C",
+      "3e^(3x)+C"
+    ],
+    "answer": 1,
+    "explanation": "链式法则逆运算。",
+    "level": 1
+  },
+  {
+    "id": "math-092",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫e^(4x) dx 等于？",
+    "options": [
+      "4e^(4x)+C",
+      "ln|x|+C",
+      "e^(4x)/4+C",
+      "e^(4x)+C"
+    ],
+    "answer": 2,
+    "explanation": "链式法则逆运算。",
+    "level": 1
+  },
+  {
+    "id": "math-093",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫x e^(x²) dx 等于？",
+    "options": [
+      "e^(x²)+C",
+      "x²e^(x²)+C",
+      "2e^(x²)+C",
+      "e^(x²)/2+C"
+    ],
+    "answer": 3,
+    "explanation": "令 u=x²。",
+    "level": 1
+  },
+  {
+    "id": "math-094",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫2x cos(x²) dx 等于？",
+    "options": [
+      "sin(x²)+C",
+      "cos(x²)+C",
+      "2sin(x²)+C",
+      "-sin(x²)+C"
+    ],
+    "answer": 0,
+    "explanation": "(sin(x²))′=2x cos(x²)。",
+    "level": 1
+  },
+  {
+    "id": "math-095",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫(ln x)/x dx 等于？",
+    "options": [
+      "1/x+C",
+      "(ln x)²/2+C",
+      "ln x+C",
+      "x ln x-x+C"
+    ],
+    "answer": 1,
+    "explanation": "令 u=ln x。",
+    "level": 2
+  },
+  {
+    "id": "math-096",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫(2x+1)³ dx 等于？",
+    "options": [
+      "3(2x+1)^2+C",
+      "(2x+1)^3/3+C",
+      "(2x+1)^4/8+C",
+      "(2x+1)^4/4+C"
+    ],
+    "answer": 2,
+    "explanation": "令 u=2x+1。",
+    "level": 1
+  },
+  {
+    "id": "math-097",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫1/(1+x²) dx 等于？",
+    "options": [
+      "ln(1+x²)+C",
+      "arcsin x+C",
+      "1/(1+x²)+C",
+      "arctan x+C"
+    ],
+    "answer": 3,
+    "explanation": "(arctan x)′=1/(1+x²)。",
+    "level": 1
+  },
+  {
+    "id": "math-098",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫1/(x²+4) dx 等于？",
+    "options": [
+      "(1/2)arctan(x/2)+C",
+      "arctan(x/2)+C",
+      "2arctan x+C",
+      "ln(x²+4)+C"
+    ],
+    "answer": 0,
+    "explanation": "使用 ∫dx/(x²+a²) 公式。",
+    "level": 1
+  },
+  {
+    "id": "math-099",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫tan x dx 等于？",
+    "options": [
+      "sec x+C",
+      "-ln|cos x|+C",
+      "ln|sin x|+C",
+      "tan²x/2+C"
+    ],
+    "answer": 1,
+    "explanation": "tan x=sin x/cos x。",
+    "level": 1
+  },
+  {
+    "id": "math-100",
+    "subject": "高等数学",
+    "topic": "不定积分",
+    "question": "∫1/(x ln x) dx 等于？",
+    "options": [
+      "1/ln x+C",
+      "x/ln x+C",
+      "ln|ln x|+C",
+      "ln x+C"
+    ],
+    "answer": 2,
+    "explanation": "令 u=ln x。",
+    "level": 2
+  },
+  {
+    "id": "english-001",
+    "subject": "大学英语中级I",
+    "topic": "语法",
+    "question": "Choose the best word: The students ____ reviewing for the final exam this week.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "主语 students 是复数，且句子使用现在进行时，因此用 are。",
+    "level": 1
+  },
+  {
+    "id": "english-002",
+    "subject": "大学英语中级I",
+    "topic": "词汇",
+    "question": "The word “confront” is closest in meaning to ____.",
+    "options": [
+      "avoid",
+      "face",
+      "forget",
+      "predict"
+    ],
+    "answer": 1,
+    "explanation": "confront 表示面对或正视。",
+    "level": 1
+  },
+  {
+    "id": "english-003",
+    "subject": "大学英语中级I",
+    "topic": "阅读",
+    "question": "When a paragraph gives a problem and then several solutions, its main structure is usually ____.",
+    "options": [
+      "problem–solution",
+      "chronological story",
+      "comparison only",
+      "definition only"
+    ],
+    "answer": 0,
+    "explanation": "先提出问题，再给出解决办法，是 problem–solution 结构。",
+    "level": 1
+  },
+  {
+    "id": "english-004",
+    "subject": "大学英语中级I",
+    "topic": "表达",
+    "question": "Which transition best introduces a contrast?",
+    "options": [
+      "Therefore",
+      "For example",
+      "However",
+      "In addition"
+    ],
+    "answer": 2,
+    "explanation": "However 用于引出转折。",
+    "level": 1
+  },
+  {
+    "id": "chem-001",
+    "subject": "普通化学",
+    "topic": "反应速率",
+    "question": "升高温度通常会加快反应速率，主要原因是？",
+    "options": [
+      "平衡常数一定变大",
+      "更多分子达到活化能",
+      "反应物浓度一定增加",
+      "催化剂自动生成"
+    ],
+    "answer": 1,
+    "explanation": "升温使分子平均动能增加，达到活化能的有效碰撞比例提高。",
+    "level": 1
+  },
+  {
+    "id": "chem-002",
+    "subject": "普通化学",
+    "topic": "酸碱平衡",
+    "question": "在 25℃ 水溶液中，pH=3 表示氢离子浓度约为？",
+    "options": [
+      "10^-1 mol/L",
+      "10^-2 mol/L",
+      "10^-3 mol/L",
+      "3 mol/L"
+    ],
+    "answer": 2,
+    "explanation": "pH=-log[H+]，所以 [H+]=10^-3 mol/L。",
+    "level": 1
+  },
+  {
+    "id": "chem-003",
+    "subject": "普通化学",
+    "topic": "氧化还原",
+    "question": "在氧化还原反应中，失去电子的物质发生什么变化？",
+    "options": [
+      "被还原",
+      "被氧化",
+      "成为催化剂",
+      "一定沉淀"
+    ],
+    "answer": 1,
+    "explanation": "失电子是氧化，得电子是还原。",
+    "level": 1
+  },
+  {
+    "id": "chem-004",
+    "subject": "普通化学",
+    "topic": "化学平衡",
+    "question": "对于放热反应，升高温度后平衡通常向哪个方向移动？",
+    "options": [
+      "反应物方向",
+      "生成物方向",
+      "一定不移动",
+      "先左后右"
+    ],
+    "answer": 0,
+    "explanation": "升温相当于加入热量，平衡向吸热方向移动。",
+    "level": 2
+  },
+  {
+    "id": "anatomy-001",
+    "subject": "人体解剖生理学",
+    "topic": "呼吸",
+    "question": "肺泡与血液之间气体交换的直接动力主要来自？",
+    "options": [
+      "渗透压差",
+      "气体分压差",
+      "体温差",
+      "血糖差"
+    ],
+    "answer": 1,
+    "explanation": "氧和二氧化碳按照分压梯度进行扩散。",
+    "level": 1
+  },
+  {
+    "id": "anatomy-002",
+    "subject": "人体解剖生理学",
+    "topic": "循环",
+    "question": "心室收缩期时，房室瓣通常处于什么状态？",
+    "options": [
+      "开放",
+      "关闭",
+      "交替快速开放",
+      "只开放右侧"
+    ],
+    "answer": 1,
+    "explanation": "心室收缩时房室瓣关闭，防止血液反流回心房。",
+    "level": 1
+  },
+  {
+    "id": "anatomy-003",
+    "subject": "人体解剖生理学",
+    "topic": "肾脏",
+    "question": "肾单位中，原尿形成的主要部位是？",
+    "options": [
+      "肾小球和肾小囊",
+      "集合管",
+      "输尿管",
+      "膀胱"
+    ],
+    "answer": 0,
+    "explanation": "血液经过肾小球滤过进入肾小囊，形成原尿。",
+    "level": 1
+  },
+  {
+    "id": "anatomy-004",
+    "subject": "人体解剖生理学",
+    "topic": "细胞功能",
+    "question": "神经细胞动作电位的快速去极化阶段主要与哪种离子内流有关？",
+    "options": [
+      "Na+",
+      "K+",
+      "Cl-",
+      "Ca2+"
+    ],
+    "answer": 0,
+    "explanation": "典型神经元动作电位的去极化主要由电压门控 Na+ 通道开放导致。",
+    "level": 2
+  },
+  {
+    "id": "xi-001",
+    "subject": "习思想",
+    "topic": "高质量发展",
+    "question": "“高质量发展”在复习时最适合从哪组关键词建立框架？",
+    "options": [
+      "速度、规模、数量",
+      "创新、协调、绿色、开放、共享",
+      "考试、排名、奖学金",
+      "生产、销售、广告"
+    ],
+    "answer": 1,
+    "explanation": "首版框架题。正式复习时请以老师课件中的表述和重点为准。",
+    "level": 1,
+    "needs_review": true
+  },
+  {
+    "id": "xi-002",
+    "subject": "习思想",
+    "topic": "全过程人民民主",
+    "question": "整理“全过程人民民主”章节时，优先建立哪种笔记结构？",
+    "options": [
+      "概念—特点—制度保障—实践案例",
+      "人物—日期—地点—天气",
+      "公式—定理—证明",
+      "单词—词根—词缀"
+    ],
+    "answer": 0,
+    "explanation": "首版框架题。正式复习时请以老师课件中的表述和重点为准。",
+    "level": 1,
+    "needs_review": true
+  },
+  {
+    "id": "xi-003",
+    "subject": "习思想",
+    "topic": "生态文明",
+    "question": "生态文明章节的复习主线更适合围绕哪种关系展开？",
+    "options": [
+      "经济发展与生态保护的协同关系",
+      "英语词汇与语法关系",
+      "积分与导数关系",
+      "血液与尿液关系"
+    ],
+    "answer": 0,
+    "explanation": "首版框架题。正式复习时请以老师课件中的表述和重点为准。",
+    "level": 1,
+    "needs_review": true
+  },
+  {
+    "id": "xi-004",
+    "subject": "习思想",
+    "topic": "国家安全",
+    "question": "整理总体国家安全观时，最先应该做什么？",
+    "options": [
+      "只背一个口号",
+      "梳理总体框架、重点领域和课程案例",
+      "只看网络短视频",
+      "跳过老师课件"
+    ],
+    "answer": 1,
+    "explanation": "首版框架题。正式复习时请以老师课件中的表述和重点为准。",
+    "level": 1,
+    "needs_review": true
+  },
+  {
+    "id": "ai-001",
+    "subject": "人工智能与自然科学",
+    "topic": "机器学习",
+    "question": "监督学习通常需要什么数据？",
+    "options": [
+      "只有随机噪声",
+      "带有目标标签的样本",
+      "完全没有输入",
+      "只有图片文件名"
+    ],
+    "answer": 1,
+    "explanation": "监督学习通过带标签样本学习输入与目标之间的关系。",
+    "level": 1
+  },
+  {
+    "id": "ai-002",
+    "subject": "人工智能与自然科学",
+    "topic": "过拟合",
+    "question": "训练集准确率很高而测试集准确率明显较低，最可能是？",
+    "options": [
+      "欠拟合",
+      "过拟合",
+      "数据完全均衡",
+      "模型没有参数"
+    ],
+    "answer": 1,
+    "explanation": "模型记住了训练集细节，泛化到新数据的能力较弱，属于过拟合。",
+    "level": 1
+  },
+  {
+    "id": "ai-003",
+    "subject": "人工智能与自然科学",
+    "topic": "分类评价",
+    "question": "在疾病筛查中，漏掉真正患病者的代价较高时，通常更关注哪个指标？",
+    "options": [
+      "召回率",
+      "文件大小",
+      "训练时间",
+      "像素数量"
+    ],
+    "answer": 0,
+    "explanation": "召回率反映真正患病者中被识别出来的比例，适合关注漏诊代价的场景。",
+    "level": 2
+  },
+  {
+    "id": "ai-004",
+    "subject": "人工智能与自然科学",
+    "topic": "科学方法",
+    "question": "使用 AI 分析实验数据时，最重要的第一步通常是？",
+    "options": [
+      "直接发布结论",
+      "明确问题、变量和验证标准",
+      "删除异常结果",
+      "只选择支持假设的数据"
+    ],
+    "answer": 1,
+    "explanation": "先定义问题和验证标准，才能避免把相关性误当因果性。",
+    "level": 1
+  }
+]

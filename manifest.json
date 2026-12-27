@@ -1,0 +1,11 @@
+{
+  "name": "StudyForge · Local-first exam OS",
+  "short_name": "StudyForge",
+  "description": "Active recall, spaced repetition and group study for college students.",
+  "start_url": "/?view=home",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "lang": "zh-CN",
+  "icons": []
+}

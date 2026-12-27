@@ -1,0 +1,78 @@
+{
+  "source": "demo curriculum",
+  "excluded": [
+    "写作"
+  ],
+  "subjects": [
+    {
+      "subject": "高等数学",
+      "file_count": 12,
+      "types": {
+        ".pdf": 12
+      },
+      "examples": [
+        "limits-and-continuity.pdf",
+        "derivative-applications.pdf",
+        "integrals-review.pdf"
+      ]
+    },
+    {
+      "subject": "大学英语中级 I",
+      "file_count": 8,
+      "types": {
+        ".pdf": 5,
+        ".docx": 3
+      },
+      "examples": [
+        "reading-unit-01.pdf",
+        "writing-drills.docx"
+      ]
+    },
+    {
+      "subject": "普通化学",
+      "file_count": 7,
+      "types": {
+        ".pdf": 7
+      },
+      "examples": [
+        "thermodynamics.pdf",
+        "acid-base-equilibrium.pdf"
+      ]
+    },
+    {
+      "subject": "人体解剖生理学",
+      "file_count": 6,
+      "types": {
+        ".pdf": 4,
+        ".pptx": 2
+      },
+      "examples": [
+        "anatomy-intro.pdf",
+        "physiology-notes.pptx"
+      ]
+    },
+    {
+      "subject": "习思想",
+      "file_count": 6,
+      "types": {
+        ".pdf": 6
+      },
+      "examples": [
+        "chapter-01.pdf",
+        "chapter-02.pdf"
+      ]
+    },
+    {
+      "subject": "人工智能与自然科学",
+      "file_count": 4,
+      "types": {
+        ".pptx": 2,
+        ".pdf": 2
+      },
+      "examples": [
+        "ai-intro.pptx",
+        "science-and-ai.pdf"
+      ]
+    }
+  ]
+}
