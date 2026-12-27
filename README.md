@@ -1,5 +1,7 @@
 # StudyForge
 
+[![checks](https://github.com/Nbg-Austin/studyforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Nbg-Austin/studyforge/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-61e9ff.svg)](LICENSE)
+
 > Local-first exam OS for students who want a short, focused study loop.
 
 StudyForge turns a messy course list into a small daily loop: **recall → feedback → spaced review → group challenge**. It runs on your own computer, keeps personal progress in the browser, and works without an AI key or cloud account.
